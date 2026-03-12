@@ -9,29 +9,29 @@ const CategoriesSection = () => {
   const dispatch = useDispatch();
   
   const categories = [
-    { title: 'Plat principal', desc: 'Des créations chaleureuses', img: '/images/gratin_dauphinois.png' },
-    { title: 'Entrée', desc: 'Préludes de fraîcheur', img: '/images/croissants_saumon.png' },
-    { title: 'Dessert', desc: 'Douceurs poétiques', img: '/images/tarte_citron.png' },
-    { title: 'Boisson', desc: 'Élixirs parfumés', img: '/images/limonade.png' },
+    { title: 'Main Course', dbValue: 'Plat principal', desc: 'Hearty creations', img: '/images/gratin_dauphinois.png' },
+    { title: 'Starter', dbValue: 'Entrée', desc: 'Fresh preludes', img: '/images/croissants_saumon.png' },
+    { title: 'Dessert', dbValue: 'Dessert', desc: 'Poetic sweetness', img: '/images/tarte_citron.png' },
+    { title: 'Drink', dbValue: 'Boisson', desc: 'Fragrant elixirs', img: '/images/limonade.png' },
   ];
 
-  const handleCategoryClick = (category) => {
-    dispatch(filterByCategory(category));
-    navigate('/recettes');
+  const handleCategoryClick = (dbValue) => {
+    dispatch(filterByCategory(dbValue));
+    navigate('/recipes');
   };
 
   return (
     <section className="mb-32">
       <div className="flex justify-between items-end mb-16 px-4">
         <div>
-          <h2 className="text-4xl md:text-5xl font-serif text-vert-profond mb-4">L'Essence des Saisons</h2>
-          <p className="text-vert-profond/70 font-light text-lg">Sélectionnés avec passion pour inspirer votre quotidien.</p>
+          <h2 className="text-4xl md:text-5xl font-serif text-vert-profond mb-4">The Essence of the Seasons</h2>
+          <p className="text-vert-profond/70 font-light text-lg">Handpicked with passion to inspire your everyday cooking.</p>
         </div>
         <button 
-          onClick={() => navigate('/recettes')}
+          onClick={() => navigate('/recipes')}
           className="group flex items-center gap-3 text-vert-sauge font-medium hover:text-vert-profond transition-colors duration-300"
         >
-          Toutes les catégories 
+          All categories 
           <span className="bg-gris-clair/50 p-3 rounded-full group-hover:bg-vert-sauge/20 transition-colors">
             <ArrowRight size={18} />
           </span>
@@ -42,13 +42,13 @@ const CategoriesSection = () => {
         {categories.map((cat, idx) => (
           <div 
             key={idx} 
-            onClick={() => handleCategoryClick(cat.title)}
+            onClick={() => handleCategoryClick(cat.dbValue)}
             className="group relative min-w-[320px] md:min-w-[420px] h-[500px] rounded-[2.5rem] overflow-hidden cursor-pointer shadow-soft shrink-0"
           >
             <div className="absolute inset-0 bg-vert-profond/20 group-hover:bg-vert-profond/40 transition-colors duration-500 z-10"></div>
             <img 
               src={cat.img} 
-              alt={`Catégorie ${cat.title}`} 
+              alt={`Category ${cat.title}`} 
               className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
             />
             <div className="absolute bottom-0 left-0 p-10 z-20 w-full bg-gradient-to-t from-vert-profond/90 via-vert-profond/50 to-transparent">

@@ -8,10 +8,10 @@ const KitchenMood = () => {
                 
                 <header className="text-center mb-24 max-w-2xl mx-auto">
                     <ScrollReveal>
-                        <span className="text-vert-sauge font-medium uppercase tracking-[0.4em] mb-4 block text-[10px] md:text-xs">L'Instant Culinaire</span>
-                        <h2 className="text-4xl md:text-6xl text-vert-profond font-serif mb-8 leading-tight">L'Atmosphère de Notre Cuisine</h2>
+                        <span className="text-vert-sauge font-medium uppercase tracking-[0.4em] mb-4 block text-[10px] md:text-xs">The Culinary Moment</span>
+                        <h2 className="text-4xl md:text-6xl text-vert-profond font-serif mb-8 leading-tight">The Atmosphere of Our Kitchen</h2>
                         <p className="text-vert-profond/60 font-light text-lg italic leading-relaxed">
-                            "La cuisine est une affaire de silence et de gestes précis, où le temps s'arrête pour laisser place à l'harmonie des produits."
+                            "Cooking is a matter of silence and precise gestures, where time stops to make way for the harmony of ingredients."
                         </p>
                     </ScrollReveal>
                 </header>
@@ -21,12 +21,12 @@ const KitchenMood = () => {
                     <ScrollReveal delay={0.1}>
                         <div className="flex flex-col gap-6 group">
                             <div className="h-[50vh] overflow-hidden rounded-[3rem] shadow-soft relative">
-                                <img src="/images/pate_brisee.png" alt="Moment suspendu" className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" />
+                                <img src="/images/pate_brisee.png" alt="A suspended moment" className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" />
                                 <div className="absolute inset-0 bg-vert-profond/10 opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
                             </div>
                             <div className="px-4">
-                                <h3 className="text-xl font-serif text-vert-profond mb-2 truncate">La Douceur de l'Aube</h3>
-                                <p className="text-vert-profond/50 text-xs uppercase tracking-[0.2em] font-medium">Lumière & Sobriété</p>
+                                <h3 className="text-xl font-serif text-vert-profond mb-2 truncate">The Softness of Dawn</h3>
+                                <p className="text-vert-profond/50 text-xs uppercase tracking-[0.2em] font-medium">Light &amp; Sobriety</p>
                             </div>
                         </div>
                     </ScrollReveal>
@@ -35,12 +35,12 @@ const KitchenMood = () => {
                     <ScrollReveal delay={0.3}>
                         <div className="flex flex-col gap-6 group">
                             <div className="h-[65vh] overflow-hidden rounded-[4rem] shadow-soft relative scale-105 mb-8">
-                                <img src="/images/croissants_saumon.png" alt="Richesse du produit" className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" />
+                                <img src="/images/croissants_saumon.png" alt="The richness of product" className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" />
                                 <div className="absolute inset-0 bg-vert-sauge/5 mix-blend-overlay"></div>
                             </div>
                             <div className="px-8 text-center">
-                                <h3 className="text-2xl font-serif text-vert-profond mb-2">L'Ingrédient Roi</h3>
-                                <p className="text-vert-profond/50 text-xs uppercase tracking-[0.3em] font-medium">Fraîcheur & Couleur</p>
+                                <h3 className="text-2xl font-serif text-vert-profond mb-2">The Star Ingredient</h3>
+                                <p className="text-vert-profond/50 text-xs uppercase tracking-[0.3em] font-medium">Freshness &amp; Color</p>
                             </div>
                         </div>
                     </ScrollReveal>
@@ -49,12 +49,12 @@ const KitchenMood = () => {
                     <ScrollReveal delay={0.5}>
                         <div className="flex flex-col gap-6 group">
                             <div className="h-[45vh] overflow-hidden rounded-[3rem] shadow-soft relative">
-                                <img src="/images/cake_chocolat.png" alt="Artisanat culinaire" className="w-full h-full object-cover transition-transform duration-1000 group-hover:rotate-1 group-hover:scale-105" />
+                                <img src="/images/cake_chocolat.png" alt="Culinary craftsmanship" className="w-full h-full object-cover transition-transform duration-1000 group-hover:rotate-1 group-hover:scale-105" />
                                 <div className="absolute inset-0 bg-vert-profond/10 opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
                             </div>
                             <div className="px-4 text-right">
-                                <h3 className="text-xl font-serif text-vert-profond mb-2">Le Geste Artisanal</h3>
-                                <p className="text-vert-profond/50 text-xs uppercase tracking-[0.2em] font-medium">Texture & Tradition</p>
+                                <h3 className="text-xl font-serif text-vert-profond mb-2">The Artisan Gesture</h3>
+                                <p className="text-vert-profond/50 text-xs uppercase tracking-[0.2em] font-medium">Texture &amp; Tradition</p>
                             </div>
                         </div>
                     </ScrollReveal>

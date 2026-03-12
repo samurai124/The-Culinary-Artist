@@ -2,11 +2,11 @@ import React from 'react';
 import { Helmet } from 'react-helmet-async';
 
 const SEO = ({ title, description, keywords, image, url, type = 'website', schema }) => {
-  const siteTitle = "L'Artiste Culinaire";
+  const siteTitle = "The Culinary Artist";
   const fullTitle = title ? `${title} | ${siteTitle}` : siteTitle;
-  const siteDescription = "Découvrez l'art de la cuisine avec nos recettes exclusives, astuces de chefs et inspirations gourmandes.";
+  const siteDescription = "Discover the art of cooking with our exclusive recipes, chef tips and gourmet inspirations."
   const metaDescription = description || siteDescription;
-  const canonicalUrl = url ? `https://lartiste-culinaire.com${url}` : 'https://lartiste-culinaire.com';
+  const canonicalUrl = url ? `https://theculinaryartist.com${url}` : 'https://theculinaryartist.com';
 
   return (
     <Helmet>

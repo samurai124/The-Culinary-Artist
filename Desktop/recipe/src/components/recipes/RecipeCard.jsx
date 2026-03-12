@@ -5,11 +5,28 @@ import ScrollReveal from '../ui/ScrollReveal';
 const RecipeCard = ({ recipe }) => {
   const navigate = useNavigate();
 
+  // Mapping for internal French values to English display
+  const categoryMap = {
+    'Plat principal': 'Main Course',
+    'Entrée': 'Starter',
+    'Dessert': 'Dessert',
+    'Boisson': 'Drink'
+  };
+
+  const levelMap = {
+    'Facile': 'Easy',
+    'Moyen': 'Medium',
+    'Difficile': 'Hard'
+  };
+
+  const displayCategory = categoryMap[recipe.categorie] || recipe.categorie;
+  const displayLevel = levelMap[recipe.niveau] || recipe.niveau;
+
   return (
     <ScrollReveal yOffset={30} duration={0.6}>
       <article 
         className="group cursor-pointer flex flex-col h-full bg-blanc-casse"
-        onClick={() => navigate(`/recettes/${recipe.id}`)}
+        onClick={() => navigate(`/recipes/${recipe.id}`)}
       >
         <div className="relative h-80 w-full mb-8 overflow-hidden rounded-[2rem] shadow-sm group-hover:shadow-soft transition-all duration-700 hover:-translate-y-2">
           <div className="absolute inset-0 bg-vert-profond/0 group-hover:bg-vert-profond/10 transition-colors duration-700 z-10"></div>
@@ -19,7 +36,7 @@ const RecipeCard = ({ recipe }) => {
             className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
           />
           <div className="absolute top-4 left-4 z-20 bg-blanc-casse/90 backdrop-blur-md px-4 py-1.5 rounded-full text-xs font-medium text-vert-profond shadow-sm">
-            {recipe.categorie}
+            {displayCategory}
           </div>
         </div>
         
@@ -32,7 +49,7 @@ const RecipeCard = ({ recipe }) => {
               {recipe.tempsPreparation}
             </span>
             <span className="text-gris-clair/80 hidden sm:inline">•</span>
-            <span className="font-light">{recipe.niveau}</span>
+            <span className="font-light">{displayLevel}</span>
           </div>
           
           <h3 className="text-3xl font-serif text-vert-profond mb-4 leading-tight group-hover:text-vert-sauge transition-colors duration-300 line-clamp-2">

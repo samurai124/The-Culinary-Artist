@@ -19,9 +19,9 @@ function App() {
           <Suspense fallback={<PageLoader />}>
             <Routes>
               <Route path="/" element={<Home />} />
-              <Route path="/recettes" element={<Recipes />} />
-              <Route path="/recettes/:id" element={<RecipeDetail />} />
-              <Route path="/a-propos" element={<About />} />
+              <Route path="/recipes" element={<Recipes />} />
+              <Route path="/recipes/:id" element={<RecipeDetail />} />
+              <Route path="/about" element={<About />} />
               <Route path="/contact" element={<Contact />} />
             </Routes>
           </Suspense>

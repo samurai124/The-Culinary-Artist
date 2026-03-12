@@ -8,7 +8,7 @@ const Contact = () => {
     window.scrollTo(0, 0);
   }, []);
 
-  const [formState, setFormState] = useState({ nom: '', email: '', sujet: '', message: '' });
+  const [formState, setFormState] = useState({ name: '', email: '', subject: '', message: '' });
 
   const handleChange = (e) => {
     setFormState({ ...formState, [e.target.name]: e.target.value });
@@ -16,42 +16,41 @@ const Contact = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    
-    alert('Votre message a été envoyé avec élégance !');
-    setFormState({ nom: '', email: '', sujet: '', message: '' });
+    alert('Your message has been sent with elegance!');
+    setFormState({ name: '', email: '', subject: '', message: '' });
   };
 
   return (
     <>
       <SEO 
         title="Contact" 
-        description="Une question, une collaboration ou simplement envie de partager ? Contactez L'Artiste Culinaire via notre formulaire dédié."
+        description="A question, a collaboration or simply want to share? Contact The Culinary Artist via our dedicated form."
         url="/contact"
       />
       <ScrollReveal className="flex flex-col md:flex-row gap-20 lg:gap-32 items-stretch py-20 pb-32 max-w-[1400px] mx-auto px-4 md:px-8">
         
         <div className="w-full md:w-1/2 flex flex-col justify-center">
-          <span className="uppercase tracking-[0.2em] text-vert-sauge font-medium text-sm mb-6">Des Mots & Des Mets</span>
+          <span className="uppercase tracking-[0.2em] text-vert-sauge font-medium text-sm mb-6">Words &amp; Dishes</span>
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-serif text-vert-profond mb-8 leading-tight text-balance">
-            Prenons le temps d'échanger.
+            Let's take the time to connect.
           </h1>
           <p className="text-xl font-light text-vert-profond/70 leading-relaxed mb-16 max-w-lg">
-            Une question sur une recette, une proposition de collaboration ou juste une envie de partager votre amour pour la bonne table ? Nous sommes à votre écoute.
+            A question about a recipe, a collaboration proposal or just a desire to share your love for good food? We're here to listen.
           </p>
 
           <div className="space-y-8 pl-6 border-l w-max border-vert-sauge/30 mb-16 hidden md:block">
               <div>
-                 <h4 className="font-serif text-vert-profond text-xl mb-1">Notre Atelier</h4>
-                 <p className="font-light text-vert-profond/60">12 Rue des Oliviers, 75000 Paris</p>
+                 <h4 className="font-serif text-vert-profond text-xl mb-1">Our Studio</h4>
+                 <p className="font-light text-vert-profond/60">12 Olive Street, Paris 75000</p>
               </div>
               <div>
-                 <h4 className="font-serif text-vert-profond text-xl mb-1">Correspondance</h4>
-                 <p className="font-light text-vert-profond/60">bonjour@artisteculinaire.fr</p>
+                 <h4 className="font-serif text-vert-profond text-xl mb-1">Correspondence</h4>
+                 <p className="font-light text-vert-profond/60">hello@theculinaryartist.com</p>
               </div>
           </div>
 
           <div className="hidden lg:block w-3/4 aspect-[4/3] rounded-[3rem] clip-organic overflow-hidden shadow-soft mt-auto relative group">
-             <img src="/images/desert.jpg" alt="Atmosphère de l'atelier" className="w-full h-full object-cover grayscale opacity-80 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-700" />
+             <img src="/images/desert.jpg" alt="Studio atmosphere" className="w-full h-full object-cover grayscale opacity-80 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-700" />
              <div className="absolute inset-0 bg-vert-profond/10 mix-blend-overlay"></div>
           </div>
         </div>
@@ -63,19 +62,19 @@ const Contact = () => {
               <div className="relative group">
                 <input 
                   type="text" 
-                  name="nom" 
-                  id="nom" 
-                  value={formState.nom}
+                  name="name" 
+                  id="name" 
+                  value={formState.name}
                   onChange={handleChange}
                   required
                   className="w-full bg-transparent border-b border-gris-clair pb-4 text-lg font-light text-vert-profond focus:outline-none focus:border-vert-sauge transition-colors peer"
                   placeholder=" "
                 />
                 <label 
-                  htmlFor="nom" 
+                  htmlFor="name" 
                   className="absolute left-0 top-0 text-vert-profond/50 transition-all duration-300 peer-focus:-translate-y-6 peer-focus:text-xs peer-focus:text-vert-sauge peer-valid:-translate-y-6 peer-valid:text-xs"
                 >
-                  Nom complet
+                  Full Name
                 </label>
               </div>
 
@@ -94,26 +93,26 @@ const Contact = () => {
                   htmlFor="email" 
                   className="absolute left-0 top-0 text-vert-profond/50 transition-all duration-300 peer-focus:-translate-y-6 peer-focus:text-xs peer-focus:text-vert-sauge peer-valid:-translate-y-6 peer-valid:text-xs"
                 >
-                  Adresse email
+                  Email Address
                 </label>
               </div>
 
               <div className="relative group">
                 <input 
                   type="text" 
-                  name="sujet" 
-                  id="sujet" 
-                  value={formState.sujet}
+                  name="subject" 
+                  id="subject" 
+                  value={formState.subject}
                   onChange={handleChange}
                   required
                   className="w-full bg-transparent border-b border-gris-clair pb-4 text-lg font-light text-vert-profond focus:outline-none focus:border-vert-sauge transition-colors peer"
                   placeholder=" "
                 />
                 <label 
-                  htmlFor="sujet" 
+                  htmlFor="subject" 
                   className="absolute left-0 top-0 text-vert-profond/50 transition-all duration-300 peer-focus:-translate-y-6 peer-focus:text-xs peer-focus:text-vert-sauge peer-valid:-translate-y-6 peer-valid:text-xs"
                 >
-                  Sujet
+                  Subject
                 </label>
               </div>
 
@@ -132,12 +131,12 @@ const Contact = () => {
                   htmlFor="message" 
                   className="absolute left-6 top-6 text-vert-profond/50 transition-all duration-300 peer-focus:-translate-y-9 peer-focus:-translate-x-2 peer-focus:bg-blanc-casse peer-focus:px-2 peer-focus:text-xs peer-focus:text-vert-sauge peer-valid:-translate-y-9 peer-valid:-translate-x-2 peer-valid:bg-blanc-casse peer-valid:px-2 peer-valid:text-xs pointer-events-none"
                 >
-                  Votre message
+                  Your message
                 </label>
               </div>
 
               <CustomButton type="submit" className="w-full py-5 text-lg mt-4">
-                Envoyer avec soin
+                Send with care
               </CustomButton>
 
             </form>
@@ -147,30 +146,30 @@ const Contact = () => {
 
       
       <ScrollReveal className="max-w-[1000px] mx-auto px-4 md:px-8 pb-32">
-          <h2 className="text-4xl font-serif text-vert-profond mb-16 text-center">Questions Fréquentes</h2>
+          <h2 className="text-4xl font-serif text-vert-profond mb-16 text-center">Frequently Asked Questions</h2>
           <div className="space-y-8">
               <div className="bg-blanc-casse p-8 md:p-10 rounded-4xl shadow-sm border border-vert-sauge/10 hover:shadow-soft transition-shadow">
                   <h3 className="text-xl font-serif text-vert-profond mb-4 flex items-center gap-3">
-                      <span className="text-vert-sauge">Q.</span> Proposez-vous des collaborations avec des marques ?
+                      <span className="text-vert-sauge">Q.</span> Do you offer brand collaborations?
                   </h3>
                   <p className="text-vert-profond/70 font-light leading-relaxed pl-8">
-                      Oui, nous sélectionnons méticuleusement nos partenaires. Si vos valeurs rejoignent notre manifeste pour une alimentation saine, esthétique et raisonnée, n'hésitez pas à nous détailler votre projet via le formulaire.
+                      Yes, we carefully select our partners. If your values align with our manifesto for healthy, aesthetic and mindful eating, feel free to detail your project through the form.
                   </p>
               </div>
               <div className="bg-blanc-casse p-8 md:p-10 rounded-4xl shadow-sm border border-vert-sauge/10 hover:shadow-soft transition-shadow">
                   <h3 className="text-xl font-serif text-vert-profond mb-4 flex items-center gap-3">
-                      <span className="text-vert-sauge">Q.</span> Peut-on utiliser vos photographies ?
+                      <span className="text-vert-sauge">Q.</span> Can we use your photographs?
                   </h3>
                   <p className="text-vert-profond/70 font-light leading-relaxed pl-8">
-                      Toutes nos images sont protégées par le droit d'auteur. Cependant, pour un usage éditorial (presse, blogs culinaires), nous pouvons fournir des licences d'utilisation. Veuillez faire une demande spécifique avec l'objet "Presse/Média".
+                      All our images are protected by copyright. However, for editorial use (press, culinary blogs), we can provide usage licenses. Please make a specific request with the subject "Press/Media".
                   </p>
               </div>
               <div className="bg-blanc-casse p-8 md:p-10 rounded-4xl shadow-sm border border-vert-sauge/10 hover:shadow-soft transition-shadow">
                   <h3 className="text-xl font-serif text-vert-profond mb-4 flex items-center gap-3">
-                      <span className="text-vert-sauge">Q.</span> Le magazine existe-t-il au format papier ?
+                      <span className="text-vert-sauge">Q.</span> Does the magazine exist in print format?
                   </h3>
                   <p className="text-vert-profond/70 font-light leading-relaxed pl-8">
-                      Pas pour le moment, L'Artiste Culinaire est une expérience 100% digitale pensée pour interagir avec vous au quotidien. Cependant, une édition annuelle de collection est en cours de création.
+                      Not at the moment — The Culinary Artist is a 100% digital experience designed to interact with you every day. However, an annual collector's edition is currently in the works.
                   </p>
               </div>
           </div>

@@ -31,7 +31,7 @@ const Hero = () => {
           transition={{ delay: 0.2, duration: 0.8 }}
           className="text-vert-sauge font-medium uppercase tracking-[0.4em] mb-6 block text-[10px] md:text-xs drop-shadow-md"
         >
-          L'Excellence Gastronomique
+          Culinary Excellence
         </Motion.span>
         
         <Motion.h1 
@@ -40,8 +40,8 @@ const Hero = () => {
           transition={{ delay: 0.4, duration: 1 }}
           className="text-4xl md:text-7xl leading-[1.1] text-blanc-casse font-serif mb-10 text-balance"
         >
-          La Symphonie des <br/>
-          <em className="italic font-light text-vert-sauge drop-shadow-sm">Saveurs</em>
+          The Symphony of <br/>
+          <em className="italic font-light text-vert-sauge drop-shadow-sm">Flavors</em>
         </Motion.h1>
         
         <Motion.div 
@@ -51,11 +51,11 @@ const Hero = () => {
           className="flex justify-center items-center"
         >
           <button 
-            onClick={() => navigate('/recettes')} 
+            onClick={() => navigate('/recipes')} 
             className="group/btn relative flex items-center justify-center bg-blanc-casse text-vert-profond rounded-full transition-all duration-500 ease-[0.22, 1, 0.36, 1] hover:pr-8 hover:pl-6 py-4 px-4 w-14 hover:w-auto h-14 overflow-hidden shadow-2xl"
           >
             <span className="whitespace-nowrap opacity-0 group-hover/btn:opacity-100 transition-opacity duration-300 font-medium text-sm mr-2 absolute left-6 translate-x-4 group-hover/btn:translate-x-0 group-hover/btn:static">
-              Découvrir le Carnet
+              Discover the Recipes
             </span>
             <svg 
               className="w-5 h-5 transition-transform duration-500 group-hover/btn:rotate-45" 

@@ -4,17 +4,17 @@ import ScrollReveal from '../ui/ScrollReveal';
 const Testimonials = () => {
     const praise = [
         {
-            quote: "Une expérience sensorielle rare. Chaque recette est un voyage dans le temps et le goût.",
+            quote: "A rare sensory experience. Every recipe is a journey through time and taste.",
             author: "Madame Figaro",
-            rank: "Gastronomie & Style"
+            rank: "Gastronomy &amp; Style"
         },
         {
-            quote: "La perfection dans la simplicité. L'Artiste Culinaire redonne ses lettres de noblesse au produit brut.",
+            quote: "Perfection in simplicity. The Culinary Artist restores nobility to the raw ingredient.",
             author: "Le Fooding",
-            rank: "Guide Urbain"
+            rank: "Urban Guide"
         },
         {
-            quote: "Plus qu'un simple carnet de recettes, c'est un manifeste pour le bien-manger contemporain.",
+            quote: "More than just a recipe book — it's a manifesto for contemporary mindful eating.",
             author: "Vogue Maison",
             rank: "Art de Vivre"
         }
@@ -28,8 +28,8 @@ const Testimonials = () => {
 
             <div className="max-w-[1400px] mx-auto text-center mb-24 relative z-10">
                 <ScrollReveal>
-                    <span className="text-vert-sauge font-medium uppercase tracking-[0.4em] mb-4 block text-xs md:text-sm">Ils nous honorent</span>
-                    <h2 className="text-4xl md:text-6xl text-blanc-casse font-serif">Regards sur la Cuisine</h2>
+                    <span className="text-vert-sauge font-medium uppercase tracking-[0.4em] mb-4 block text-xs md:text-sm">They honor us</span>
+                    <h2 className="text-4xl md:text-6xl text-blanc-casse font-serif">A Look at Our Cuisine</h2>
                 </ScrollReveal>
             </div>
 
@@ -38,12 +38,14 @@ const Testimonials = () => {
                     <ScrollReveal key={i} delay={0.2 * i}>
                         <div className="flex flex-col items-center text-center">
                             <span className="text-6xl text-vert-sauge/30 font-serif mb-8 select-none">"</span>
-                            <p className="text-gris-clair/90 text-xl font-light leading-relaxed italic mb-8">
-                                {item.quote}
+                            <p className="text-gris-clair/90 text-xl font-light leading-relaxed italic mb-8"
+                               dangerouslySetInnerHTML={{ __html: item.quote }}>
                             </p>
                             <div className="flex flex-col">
                                 <span className="text-blanc-casse font-serif text-lg tracking-wide">{item.author}</span>
-                                <span className="text-vert-sauge/60 text-[10px] uppercase tracking-[0.3em] mt-2 font-medium">{item.rank}</span>
+                                <span className="text-vert-sauge/60 text-[10px] uppercase tracking-[0.3em] mt-2 font-medium"
+                                      dangerouslySetInnerHTML={{ __html: item.rank }}>
+                                </span>
                             </div>
                         </div>
                     </ScrollReveal>

@@ -10,8 +10,8 @@ const FeaturedRecipes = () => {
   return (
     <section className="mb-32">
       <div className="flex flex-col items-center text-center mb-16 px-4">
-        <span className="text-vert-sauge uppercase tracking-[0.2em] text-sm mb-4 font-medium">Coups de Coeur</span>
-        <h2 className="text-4xl md:text-5xl font-serif text-vert-profond mb-6">Les Trésors du Chef</h2>
+        <span className="text-vert-sauge uppercase tracking-[0.2em] text-sm mb-4 font-medium">Chef's Favorites</span>
+        <h2 className="text-4xl md:text-5xl font-serif text-vert-profond mb-6">The Chef's Treasures</h2>
         <div className="w-16 h-px bg-vert-sauge/50"></div>
       </div>
       

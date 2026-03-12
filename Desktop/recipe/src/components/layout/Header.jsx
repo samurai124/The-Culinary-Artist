@@ -7,9 +7,9 @@ const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const navLinks = [
-    { label: 'Accueil', path: '/' },
-    { label: 'Recettes', path: '/recettes' },
-    { label: 'À propos', path: '/a-propos' },
+    { label: 'Home', path: '/' },
+    { label: 'Recipes', path: '/recipes' },
+    { label: 'About', path: '/about' },
     { label: 'Contact', path: '/contact' },
   ];
 
@@ -17,7 +17,7 @@ const Header = () => {
     <>
       <header className="fixed top-4 md:top-6 left-1/2 -translate-x-1/2 z-[60] w-[95%] lg:w-11/12 max-w-[1600px] bg-blanc-casse/90 backdrop-blur-lg rounded-[2.5rem] md:rounded-4xl shadow-soft border border-gris-clair/50 py-4 px-6 md:px-8 flex justify-between items-center transition-all duration-300">
         <Link to="/" className="text-xl md:text-2xl font-serif text-vert-profond font-bold tracking-tight">
-          L'Artiste Culinaire
+          The Culinary Artist
         </Link>
         
         <nav className="hidden md:flex gap-10 items-center">
@@ -106,7 +106,7 @@ const Header = () => {
               transition={{ delay: 0.5, duration: 0.5 }}
               className="absolute bottom-12 text-center w-full text-vert-profond/50 text-sm font-light uppercase tracking-[0.2em]"
             >
-              L'Artiste Culinaire © {new Date().getFullYear()}
+              The Culinary Artist © {new Date().getFullYear()}
             </Motion.div>
           </Motion.div>
         )}

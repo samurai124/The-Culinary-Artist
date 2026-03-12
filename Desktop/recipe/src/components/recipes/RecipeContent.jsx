@@ -10,8 +10,8 @@ const RecipeContent = () => {
     <div className="flex-grow">
       {recipes.length === 0 ? (
         <div className="flex flex-col items-center justify-center py-32 text-center h-full">
-          <p className="text-3xl font-serif text-vert-profond/40 mb-4">Aucune recette trouvée</p>
-          <p className="font-light text-vert-profond/50">Veuillez sélectionner une autre catégorie.</p>
+          <p className="text-3xl font-serif text-vert-profond/40 mb-4">No recipes found</p>
+          <p className="font-light text-vert-profond/50">Please select another category.</p>
         </div>
       ) : (
         <div className="magazine-grid">

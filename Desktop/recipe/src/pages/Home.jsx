@@ -17,9 +17,9 @@ const Home = () => {
   return (
     <div className="pb-10">
       <SEO 
-        title="Accueil" 
-        description="L'Artiste Culinaire : Explorez un univers de saveurs authentiques, de recettes créatives et de bien-être à travers notre passion pour la gastronomie."
-        keywords="cuisine, recettes, gastronomie, artiste culinaire, bien-être, lifestyle"
+        title="Home" 
+        description="The Culinary Artist: Explore a world of authentic flavors, creative recipes and well-being through our passion for gastronomy."
+        keywords="cooking, recipes, gastronomy, culinary artist, wellness, lifestyle"
       />
       
       <ScrollReveal yOffset={0} duration={1}>
@@ -72,13 +72,13 @@ const Home = () => {
         <section className="my-48 text-center max-w-2xl mx-auto px-4 bg-vert-sauge/5 p-20 rounded-[4rem] border border-vert-sauge/20 relative overflow-hidden group">
           <div className="absolute top-0 right-0 w-32 h-32 bg-vert-sauge/10 rounded-full blur-[40px] group-hover:scale-150 transition-transform duration-[2s]"></div>
           
-          <h2 className="text-4xl md:text-5xl font-serif text-vert-profond mb-6 relative z-10">Un Projet Épicurien ?</h2>
+          <h2 className="text-4xl md:text-5xl font-serif text-vert-profond mb-6 relative z-10">An Epicurean Project?</h2>
           <p className="text-vert-profond/70 mb-12 text-lg font-light leading-relaxed relative z-10">
-            Que ce soit pour une collaboration gastronomique, un événement privé, ou simplement pour échanger autour de la dolce vita...
+            Whether for a gastronomic collaboration, a private event, or simply to chat about the good life...
           </p>
           <div className="relative z-10">
             <CustomButton variant="outline" onClick={() => navigate('/contact')} className="px-14 py-6 text-lg tracking-widest uppercase text-xs">
-              Nous Écrire
+              Write to Us
             </CustomButton>
           </div>
         </section>
